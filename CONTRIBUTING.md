@@ -15,7 +15,7 @@
 Choose the smallest matching plugin:
 
 - `core` – daily skills or shared capabilities used by other plugins
-- `workflow` – feature planning, delivery, review and backlog skills
+- `workflow` – research, feature planning, delivery, review and backlog skills
 - `thinking` – optional deep analysis for important engineering decisions
 
 Do not put a skill in `core` only because it is useful.

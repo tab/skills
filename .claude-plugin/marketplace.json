@@ -16,7 +16,7 @@
     {
       "name": "workflow",
       "source": "./plugins/workflow",
-      "description": "Feature planning, delivery and review workflows for Claude Code and Codex.",
+      "description": "Research, feature delivery and review workflows for Claude Code and Codex.",
       "author": {
         "name": "tab"
       }

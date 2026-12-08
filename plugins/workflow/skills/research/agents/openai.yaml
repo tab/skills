@@ -1,0 +1,4 @@
+interface:
+  display_name: "Research"
+  short_description: "Delegate research and combine verified evidence"
+  default_prompt: "Use $research to inspect these sources with subagents and combine the evidence."

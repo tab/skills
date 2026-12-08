@@ -28,7 +28,7 @@ codex plugin add workflow@skills
 
 Start a new session after installation.
 
-`core` and `workflow` cover daily feature work.
+`core` and `workflow` cover daily research and feature work.
 `thinking` adds the optional `council` workflow for important decisions.
 
 ## Upgrade
@@ -58,7 +58,7 @@ Start a new session after upgrading.
 ## Skills
 
 | Skill              | Plugin     | Description                                                            |
-|--------------------|------------|------------------------------------------------------------------------|
+| ------------------ | ---------- | ---------------------------------------------------------------------- |
 | `clarify`          | `core`     | Explain expectation mismatches with current evidence                   |
 | `cmt`              | `core`     | Draft a Conventional Commit message for the current Git changes        |
 | `humanify`         | `core`     | Make prose, Markdown and code comments clear and natural               |
@@ -68,6 +68,7 @@ Start a new session after upgrading.
 | `coverage`         | `workflow` | Raise test coverage to tiers by testability                            |
 | `feature`          | `workflow` | Plan and deliver a feature with clear scope and durable context        |
 | `feature-backfill` | `workflow` | Restore feature artifacts from repository history                      |
+| `research`         | `workflow` | Delegate source research and combine verified evidence                 |
 
 Use:
 
@@ -75,6 +76,11 @@ Use:
 - `$cmt` in Codex
 
 If `/cmt` conflicts with another command, use `/core:cmt` in Claude Code.
+
+Use `/workflow:research` in Claude Code or `$workflow:research` in Codex to delegate source research.
+The main session assigns research, selects each agent's model and effort and combines the evidence.
+The skill also applies when a request needs source research before a review, decision or plan.
+Source tools and domain skills supply the source-specific procedures.
 
 ## Feature workflow
 
