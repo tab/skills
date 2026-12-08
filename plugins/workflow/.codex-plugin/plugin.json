@@ -1,7 +1,7 @@
 {
   "name": "workflow",
-  "version": "2.0.0",
-  "description": "Feature planning, delivery and review workflows for Claude Code and Codex.",
+  "version": "2.1.0",
+  "description": "Research, feature delivery and review workflows for Claude Code and Codex.",
   "author": {
     "name": "tab",
     "url": "https://github.com/tab"
@@ -17,8 +17,8 @@
   "skills": "./skills/",
   "interface": {
     "displayName": "Workflow",
-    "shortDescription": "Plan, build and review software features",
-    "longDescription": "Keep feature scope, plans, progress, deferred work and review gates in clear project artifacts.",
+    "shortDescription": "Research, plan, build and review",
+    "longDescription": "Delegate source research and manage feature scope, plans, progress, deferred work and review gates.",
     "developerName": "tab",
     "category": "Productivity",
     "capabilities": [
